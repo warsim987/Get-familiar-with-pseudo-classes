@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    font-family: fantasy;
+}
+
+.topnav {
+    overflow: hidden;
+    background-color: aqua;
+}
+
+.topnav a {
+    float: left;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.topnav a:hover {
+    background-color: rgb(255, 0, 140);
+    color: black;
+}
+
+.topnav a.active {
+    background-color: rgb(48, 25, 255);
+    color: black;
+}
